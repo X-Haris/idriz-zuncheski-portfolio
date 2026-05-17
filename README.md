@@ -83,5 +83,5 @@ cd idriz-zuncheski-portfolio
 ---
 
 <div align="center">
-<sub>© 2025 Haris Abduloski</sub>
+<sub>© 2026 Haris Abduloski</sub>
 </div>
