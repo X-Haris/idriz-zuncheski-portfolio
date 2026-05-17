@@ -54,13 +54,10 @@ hood panel to uncover the portfolio content underneath.
 No installation required. Just open the file:
 
 ```bash
-# Option 1 — double-click
-# Open index.html in your browser.
-
-# Option 2 — VS Code Live Server
+# Option 1 — VS Code Live Server
 # Install "Live Server" extension → right-click index.html → "Open with Live Server"
 
-# Option 3 — Python one-liner (from the project folder)
+# Option 2 — Python one-liner (from the project folder)
 python -m http.server 8080
 # Then visit http://localhost:8080
 ```
@@ -76,42 +73,9 @@ cd idriz-zuncheski-portfolio
 # Open index.html
 ```
 
-## File Structure
-
-```
-idriz-zuncheski-portfolio/
-├── index.html          # Entry point — loads React, Babel, and all JSX modules
-├── styles.css          # All styling (3D transforms, themes, animations)
-├── app.jsx             # Root App component, scroll-driven animation engine
-├── parts.jsx           # Hero, nav, section layouts, revealed content
-├── pages.jsx           # In-paper sub-views (projects, resume, about, skills)
-├── hand.jsx            # Robotic arm component (frame-based PNG animation)
-├── tweaks-panel.jsx    # Tweaks panel shell and reusable form controls
-├── tweaks-mount.jsx    # Connects tweaks controls to the app state
-└── assets/
-    ├── robot-arm.png
-    ├── arm-frame-0.png
-    ├── arm-frame-1.png
-    ├── arm-frame-2.png
-    └── arm-frame-3.png
-```
-
-## Customization
-
-The Tweaks panel (bottom-right corner) exposes:
-
-| Control | Options |
-|---|---|
-| Reveal mechanic | Hood / Iris / Unfold |
-| Reveal speed | 0.5× — 2.0× |
-| Background tone | Charcoal / Navy / Black |
-| Accent color | Any hex color |
-| Density | Cozy / Default / Spacious |
-| Grip variant | Default / Claw / Pinch / Relaxed |
-
 ## Credits
 
-- Built by **Haris**
+- Built by **Haris Abduloski**
 - Built with [React](https://react.dev/) + [Babel Standalone](https://babeljs.io/docs/babel-standalone)
 - Fonts by [Google Fonts](https://fonts.google.com/)
 - Hosted on [GitHub Pages](https://pages.github.com/)
@@ -119,5 +83,5 @@ The Tweaks panel (bottom-right corner) exposes:
 ---
 
 <div align="center">
-<sub>© 2025 Haris</sub>
+<sub>© 2025 Haris Abduloski</sub>
 </div>
